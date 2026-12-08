@@ -89,6 +89,25 @@ h1{
 }
 .dot{width:8px;height:8px;border-radius:50%;background:#69D8A0}
 
+
+.profile-photo-wrap{
+  position:relative;max-width:390px;margin-left:auto;
+  border:1px solid #624052;border-radius:12px;
+  padding:10px;background:linear-gradient(145deg,#241925,#101522);
+  box-shadow:0 20px 70px #0008;
+}
+.profile-photo{
+  display:block;width:100%;aspect-ratio:4/5;
+  object-fit:cover;object-position:center 28%;
+  border-radius:7px;
+}
+.photo-caption{
+  display:flex;justify-content:space-between;gap:12px;
+  padding:14px 5px 5px;font-size:10px;
+  letter-spacing:1.3px;color:var(--pink2);
+}
+.photo-caption span:last-child{color:var(--muted);text-align:right}
+
 .security-visual{
   border:1px solid #513749;border-radius:12px;
   padding:28px;background:linear-gradient(145deg,#201724,#101522);
@@ -253,15 +272,11 @@ footer{padding:28px 0;border-top:1px solid var(--line)}
    <div class="availability"><span class="dot"></span> LEARNING • BUILDING • EVOLVING</div>
   </div>
 
-  <div class="security-visual">
-   <div class="eyebrow">DIGITAL SECURITY PROFILE</div>
-   <div class="shield"><span>⌑</span></div>
-   <div class="visual-title">SECURE. ANALYSE. PROTECT.</div>
-   <div class="visual-sub">A JOURNEY INTO CYBERSECURITY</div>
-   <div class="visual-grid">
-    <div><b>⌑</b>INFORMATION<br>SECURITY</div>
-    <div><b>⌕</b>THREAT<br>DETECTION</div>
-    <div><b>⌘</b>NETWORK<br>SECURITY</div>
+  <div class="profile-photo-wrap">
+   <img class="profile-photo" src="assets/mbali-headshot.png" alt="Professional portrait of Mbali Mdhlalose">
+   <div class="photo-caption">
+    <span>MBALI MDHLALOSE</span>
+    <span>CYBERSECURITY TRAINEE</span>
    </div>
   </div>
  </div>
